@@ -23,7 +23,7 @@ function App() {
 
   return (
     <>
-      <h1>pikacu</h1>
+      <h1>pikachu</h1>
       <button onClick={ () => trocarTela('login')}>login</button>
       <button onClick={ () => trocarTela('cadastro')}>cadastro</button>
        <button onClick={ () => trocarTela('usuario')}>usuário</button>
